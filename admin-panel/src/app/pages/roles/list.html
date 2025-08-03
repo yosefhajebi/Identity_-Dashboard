@@ -1,0 +1,10 @@
+<h2>نقش‌ها</h2>
+<ul>
+  <li *ngFor="let role of roles">
+    {{ role.name }} - {{ role.description }}
+    <!-- <button [routerLink]="['/roles/edit', role.id]">✏️ ویرایش</button> -->
+    <button (click)="navigateEditRole(role.id)">✏️ ویرایش</button>
+    <button (click)="deleteRole(role.id)">🗑️ حذف</button>
+  </li>
+</ul>
+<a routerLink="/roles/add">➕ افزودن نقش</a>

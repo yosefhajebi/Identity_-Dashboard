@@ -1,0 +1,25 @@
+<h2>{{ isEdit ? '✏️ ویرایش کاربر' : '🆕 ساخت کاربر جدید' }}</h2>
+
+<form [formGroup]="form" (ngSubmit)="submit()">
+  <label>نام:</label>
+  <input formControlName="name" />
+
+  <label>ایمیل:</label>
+  <input formControlName="email" />
+
+  <label>نقش:</label>
+  <select formControlName="role">
+    <option *ngFor="let role of roles" [ngValue]="role">{{ role.name }}</option>
+  </select>
+
+  <div *ngIf="form.value.role">
+    <h4>مجوزهای نقش:</h4>
+    <ul>
+      <!-- <li *ngFor="let p of form.value.role.permissions">
+        ✅ {{ p.name }}
+      </li> -->
+    </ul>
+  </div>
+
+  <button type="submit">ثبت</button>
+</form>

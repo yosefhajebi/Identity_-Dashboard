@@ -1,0 +1,9 @@
+<h2>➕ افزودن مجوز جدید</h2>
+
+<form (ngSubmit)="addPermission()">
+  <label for="name">نام مجوز:</label>
+  <input type="text" [(ngModel)]="permissionName" name="name" required />
+
+  <button type="submit">ثبت</button>
+  <button type="button" routerLink="/permissions">بازگشت</button>
+</form>

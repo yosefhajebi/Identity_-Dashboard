@@ -1,0 +1,11 @@
+<h2>➕ افزودن نقش</h2>
+<form [formGroup]="form" (ngSubmit)="submit()">
+  <label>نام نقش:</label>
+  <input formControlName="name" required />
+
+  <label>توضیحات:</label>
+  <textarea formControlName="description"></textarea>
+
+  <button type="submit">ثبت</button>
+</form>
+<a routerLink="/roles">⬅️ بازگشت</a>

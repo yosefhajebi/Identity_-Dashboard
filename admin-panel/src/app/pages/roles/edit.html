@@ -1,0 +1,11 @@
+<h2>✏️ ویرایش نقش</h2>
+<form [formGroup]="editForm" (ngSubmit)="submit()">
+  <label>نام نقش:</label>
+  <input formControlName="name" required />
+
+  <label>توضیحات:</label>
+  <textarea formControlName="description"></textarea>
+
+  <button type="submit">ذخیره تغییرات</button>
+</form>
+<a routerLink="/roles">⬅️ بازگشت</a>
